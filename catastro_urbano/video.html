@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+<div class="demo-container">
+  <div class="demo-phone">
+    <div class="demo-screen">
+      <!-- Contenido existente... -->
+      
+      <!-- Agrega este botón donde quieras que aparezca -->
+      <div class="more-info-container" style="padding: 0 20px 20px;">
+        <button class="more-info-btn" onclick="showVideo()">
+          <i class="fas fa-info-circle"></i> Más información
+        </button>
+      </div>
+      
+      <!-- El modal que contendrá el video -->
+      <div id="videoModal" class="video-modal">
+        <div class="modal-content">
+          <span class="close-btn" onclick="hideVideo()">&times;</span>
+          <video controls id="demoVideo" width="100%">
+            <source src="Video de WhatsApp 2025-08-12 a las 14.18.41_3e760efd.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5.
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Estilos para el modal del video */
+  .video-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.9);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .modal-content {
+    position: relative;
+    width: 90%;
+    max-width: 800px;
+  }
+  
+  .close-btn {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+  }
+  
+  .more-info-btn {
+    background-color: var(--comms);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin: 10px auto;
+    width: fit-content;
+  }
+  
+  .more-info-btn i {
+    font-size: 16px;
+  }
+</style>
+
+<script>
+  function showVideo() {
+    const modal = document.getElementById('videoModal');
+    const video = document.getElementById('demoVideo');
+    
+    modal.style.display = 'flex';
+    video.play();
+  }
+  
+  function hideVideo() {
+    const modal = document.getElementById('videoModal');
+    const video = document.getElementById('demoVideo');
+    
+    video.pause();
+    modal.style.display = 'none';
+  }
+  
+  // Cerrar al hacer clic fuera del video
+  window.onclick = function(event) {
+    const modal = document.getElementById('videoModal');
+    if (event.target == modal) {
+      hideVideo();
+    }
+  }
+</script>
+
+</body>
+</html>

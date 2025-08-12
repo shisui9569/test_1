@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIAMsoft - Soluciones Municipales</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/web.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <script src="web.js"></script>
+
+    <!-- Barra lateral de redes sociales -->
+    <div class="social-bar">
+        <a href="https://www.facebook.com/SIAMSoftSftwareparamunicipalidades/" target="_blank" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.tiktok.com/@siamsoft_peru" target="_blank" class="social-icon tiktok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://x.com/siamsoft" target="_blank" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.youtube.com/@siamsoft" target="_blank" class="social-icon youtube"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.siamsoft.net/siam/" target="_blank" class="social-icon web"><i class="fas fa-globe"></i></a>
+    </div>
+    </head>
+<body>
+<!-- Botón flotante -->
+<div id="chatbot-icon">
+    <img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" alt="Chatbot">
+</div>
+
+<!-- Ventana del chatbot -->
+<div id="chatbot-window">
+    <div class="chatbot-header">
+        Asistente de Catastro
+    </div>
+    <div class="chatbot-messages" id="chatbot-messages">
+        <!-- Mensajes aparecerán aquí -->
+    </div>
+    <div class="chatbot-input">
+        <input type="text" id="user-input" placeholder="Escribe tu mensaje...">
+        <button id="send-button">Enviar</button>
+    </div>
+</div>iv>
+    </div>
+
+    <!-- Header -->
+    <header class="header-area header-sticky wow slideInDown animated background-header" data-wow-duration="0.75s" data-wow-delay="0s" style="visibility: visible;-webkit-animation-duration: 0.75s; -moz-animation-duration: 0.75s; animation-duration: 0.75s;-webkit-animation-delay: 0s; -moz-animation-delay: 0s; animation-delay: 0s;">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <nav class="main-nav">
+                        <a href="web.html" class="logo">
+                            <img src="img/logo_siam.png" alt="siam">
+                        </a>
+                        <ul class="nav">
+                            <li class="scroll-to-section"><a href="#inicio" class="active">INICIO</a></li>
+                             <li class="scroll-to-section"><a href="#beneficios" class="">BENEFICIOS</a></li>
+                            <li class="scroll-to-section"><a href="#modulos" class="">MÓDULOS</a></li>
+                           
+                            
+                        </ul>        
+                        <a class="menu-trigger">
+                            <span>Menu</span>
+                        </a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>Transforma tu Municipio</h1>
+            <p>¿Quieres mejorar tu recaudación tributaria? Empieza por un catastro confiable.!</p>
+            <a href="https://wa.me/51996909051?text=hola,%20deseo%20más%20información%20sobre%20catastro%20urbano" class="btn-info">Solicitar Demostración</a>
+            <a href="#modulos" class="btn-info" style=>Ver Módulos</a>
+        </div>
+    </section>
+
+    <!--SECCIÓN: CARRUSEL DE IMÁGENES-->
+    <section class="feature-section">
+        <div class="carousel-container">
+            <div class="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="img/8.png" alt="Interfaz de búsqueda avanzada del sistema" loading="lazy">
+                        <div class="carousel-caption">
+                            <h4></h4>
+                            <p>Registro de zonas, habilitaciones urbanas, manzanas y predios con geoportal interactivo.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/cajas y rentas.png" alt="Mapa de ubicación de documentos" loading="lazy">
+                        <div class="carousel-caption">
+                            <h4>Rentas Municipales</h4>
+                            <p>Cálculo automatizado del impuesto predial y arbitrios con módulo de fiscalización tributaria.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/catastro .png" alt="Detalle de documento con historial" loading="lazy">
+                        <div class="carousel-caption">
+                            <h4>Catastro Urbano</h4>
+                            <p>>Registro de zonas, habilitaciones urbanas, manzanas y predios con geoportal interactivo.</p>
+                        </div>
+                    </div>
+                </div>
+                <!--botones de navegación del carrusel-->
+                <button class="carousel-control prev" aria-label="Anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-control next" aria-label="Siguiente">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <!--Indicadores inferiores-->
+                <div class="carousel-indicators">
+                    <button class="indicator active" aria-label="Ir a diapositiva 1"></button>
+                    <button class="indicator" aria-label="Ir a diapositiva 2"></button>
+                    <button class="indicator" aria-label="Ir a diapositiva 3"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/carrusel.js"></script>
+
+    <!-- Por qué elegirnos -->
+    <section class="section" id="por-que-elegirnos">
+        <div class="container">
+            <div class="section-title">
+                <h2> POR QUE ELEGIR SIAMsoft</h2>
+            </div>
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <p style="font-size: 20px; font-weight: 500;">Porque no solo vendemos software: acompañamos a tu municipio en todo el proceso de implementación, capacitación y soporte. Nuestro equipo conoce las necesidades del sector público y se enfoca en resultados tangibles.</p>
+                <a href="por que elegir siam.html" class="btn-info">Más Información</a>           
+            </div>
+        </div>
+    </section>
+   
+    <!-- Módulos -->
+    <section class="section highlight" id="modulos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestros Módulos</h2>
+            </div>
+            
+<section class="section highlight-section" id="modulos">
+    <div class="container">
+        <div class="module-cards">
+            <div class="module-card">
+                <h3>1. CATASTRO URBANO</h3>
+                <ul>
+                    <li>Registro de zonas, habilitaciones urbanas, manzanas y predios</li>
+                    <li>Emisión de fichas catastrales</li>
+                    <li>Geoportal interactivo con ubicación exacta de cada inmueble</li>
+                    <li>Módulo 100% compatible con el sistema Nacional de información catastral predial (SNCP)</li>
+                    <button class="btn-info" onclick="showVideoFirst('catastro')">Más información</button>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modal para el video -->
+<div id="videoModal" class="video-modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeVideoModal()">&times;</span>
+        <div class="video-wrapper">
+            <video id="moduleVideo" controls>
+                Tu navegador no soporta videos HTML5.
+            </video>
+        </div>
+        <div class="modal-actions">
+            <button class="btn-continue" onclick="continueToContent()">Continuar al contenido</button>
+        </div>
+    </div>
+</div>
+    </section>
+            <div class="card">
+                <h3>Rentas Municipales</h3>
+                <ul>
+                    <li>Cálculo automatizado de impuestos</li>
+                    <li>Fiscalización tributaria</li>
+                    <li>Emisión de cuponeras</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+     <!-- Beneficios -->
+    <section class="section" id="beneficios">
+        <div class="container">
+            <div class="section-title">
+                <h2>2. BENEFICIOS PARA LA MUNICIPALIDAD</h2>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <h3>Mayor recaudación tributaria</h3>
+                    <a href="recaudacion.html" class="benefit-link">Mas información</a>
+                </div>
+                
+                <div class="benefit-item">
+                    <h3>Menor tiempo de atención al ciudadano</h3>
+                    <a href="menor tirmpo.html" class="benefit-link">Mas información</a>
+                </div>
+                
+                <div class="benefit-item">
+                    <h3>Reducción de errores humanos</h3>
+                    <a href="reduccion de_errores.html" class="benefit-link">Mas información</a>
+                </div>
+                
+                <div class="benefit-item">
+                    <h3>Mejora en la toma de decisiones estratégicas</h3>
+                    <a href="toma de decicciones.html" class="benefit-link">Mas información</a>
+                </div>
+                
+                <div class="benefit-item">
+                    <h3>Incremento en la confianza ciudadana</h3>
+                    <a href="confianza.html" class="benefit-link">Mas información</a>
+                </div>
+                
+                <div class="benefit-item">
+                    <h3>Cumplimiento del Plan de Incentivos</h3>
+                    <a href="plan de incentivos.html" class="benefit-link">Mas información</a>
+                </div>
+
+                <div class="benefit-item">
+                    <h3>Reducción de evasión del impouesto predial</h3>
+                    <a href="evacion.html" class="benefit-link">Mas información</a>
+                </div>
+
+                <div class="benefit-item">
+                    <h3>Predios georreferenciados</h3>
+                    <a href="predios.html" class="benefit-link">Mas información</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sección Dirigido a -->
+    <section class="section" id="dirigido">
+        <div class="container">
+            <div class="section-title">
+                <h2>3. ¿A QUIÉN VA DIRIGIDO ESTE SISTEMA?</h2>
+            </div>
+            
+            <div class="dirigido-card">
+                <ul class="dirigido-list">
+                    <li>Municipalidades provinciales y distritales</li>
+                    <li>Gerencias de rentas, catastro y fiscalización</li>
+                    <li>Áreas de tecnología</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="module-cards">
+                <div class="module-card">
+                    <h3>4. Módulo de Catastro Urbano</h3>
+                    <ul>
+                        <li>Registro y administración de zonas, sectores y manzanas</li>
+                        <li>Fichas catastrales digitales con datos detallados por predio</li>
+                        <li>Integración cartográfica con mapas georreferenciados</li>
+                        <li>Visualización de predios en geoportales públicos y privados</li>
+                        <li>Emisión de documentos catastrales (constancias, certificados, etc.)</li>
+                        <a href="modulos de catastro.html" class="btn-info"> Mas informacion</a>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <h3>5. Módulo de Rentas Municipales</h3>
+                    <ul>
+                        <li>Cálculo automatizado del impuesto predial y arbitrios</li>
+                        <li>Gestión del impuesto de alcabala y vehicular</li>
+                        <li>Módulo de fiscalización tributaria con generación de resoluciones</li>
+                        <li>Emisión de cuponeras por manzana o vía</li>
+                        <li>Registro y monitoreo de fraccionamientos</li>
+                        <a href="modulo de rentas M.html" class="btn-info"> Mas informacion</a>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <h3>6. Módulo de Caja</h3>
+                    <ul>
+                        <li>Control de ingresos municipales por todos los conceptos</li>
+                        <li>Registro diario de pagos y conciliación bancaria simplificada</li>
+                        <li>Integración con medios digitales de pago (POS, billeteras electrónicas)</li>
+                        <li>Reportes contables y financieros en tiempo real</li>
+                        <a href="modulo de caja.html" class="btn-info"> Mas informacion</a>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <h3>7. Módulo de Atención Ciudadana</h3>
+                    <ul>
+                        <li>Central de notificaciones para correos y WhatsApp</li>
+                        <li>Consultas ciudadanas en línea: tributos, predios, pagos, arbitrios</li>
+                        <li>Visualización del estado de cuenta del contribuyente</li>
+                        <li>Generación automática de alertas por vencimientos</li>
+                        <a href="Módulo de Atención Ciudadana.html" class="btn-info"> Mas informacion</a>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contáctanos</h2>
+                <p>Estamos listos para transformar la gestión de tu municipalidad</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <p>Si deseas más información sobre nuestros sistemas o una demostración personalizada, no dudes en contactarnos.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Sitio Web</h4>
+                                <a href="http://www.siamsoft.com" target="_blank"></a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:informes@siamsoft.com">informes siamperu@hotmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Teléfono</h4>
+                                <a href="tel:+51987654321">+51 996 909 051</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            
+                <div class="form-container">
+                    <form id="contactForm" onsubmit="enviarAGmail(event)">
+                        <div class="form-group">
+                            <label for="nombre" class="required">Nombre Completo *</label>
+                            <input type="text" id="nombre" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="correo" class="required">Correo Electrónico *</label>
+                            <input type="email" id="correo" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="municipalidad">Municipalidad</label>
+                            <input type="text" id="municipalidad">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="asunto" class="required">Asunto *</label>
+                            <select id="asunto" required>
+                                <option value="" disabled selected>Seleccione un tema</option>
+                                <option value="Consulta general">Consulta general</option>
+                                <option value="Solicitud de demo">catastro urbano </option>
+                                <option value="Solicitud de demo">beneficios para la municipálidad </option>
+                                <option value="Solicitud de demo">modulo de rentas municipales </option>
+                                <option value="Solicitud de demo">modulo de Caja </option>
+                                <option value="Solicitud de demo">modulos de atención ciudadana </option>
+                                <option value="Soporte técnico">Soporte técnico</option>
+                                <option value="Facturación">Facturación</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensaje" class="required">Mensaje *</label>
+                            <textarea id="mensaje" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                    </form>
+                </div>
+
+                <script>
+                    function enviarAGmail(event) {
+                        event.preventDefault();
+
+                        const nombre = document.getElementById("nombre").value;
+                        const correo = document.getElementById("correo").value;
+                        const municipalidad = document.getElementById("municipalidad").value;
+                        const asuntoSelect = document.getElementById("asunto");
+                        const asunto = asuntoSelect.options[asuntoSelect.selectedIndex].text;
+                        const mensaje = document.getElementById("mensaje").value;
+
+                        const cuerpo =
+                            `Nombre: ${nombre}\n` +
+                            `Correo: ${correo}\n` +
+                            `Municipalidad: ${municipalidad}\n` +
+                            `Asunto: ${asunto}\n\n` +
+                            `Mensaje:\n${mensaje}`;
+
+                        const gmailLink = `https://mail.google.com/mail/?view=cm&fs=1&to=rs.siamsoft@gmail.com&su=${encodeURIComponent(
+                            asunto
+                        )}&body=${encodeURIComponent(cuerpo)}`;
+
+                        window.open(gmailLink, "_blank");
+                    }
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer con fondo blanco -->
+    <footer style="background-color: rgb(37, 35, 35); color: #ffffff;">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SIAMsoft</h3>
+                    <p>Sistema integral de Administración Municipal - Transformando la gestión pública local a través de tecnología moderna y adaptada.</p>
+                    <div class="social-links">
+                        <a href="#" style="color: #ffffff;"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" style="color: #ffffff;"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" style="color: #ffffff;"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Módulos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" style="color: #ffffff;">Catastro Urbano</a></li>
+                        <li><a href="#" style="color: #ffffff;">Rentas Municipales</a></li>
+                        <li><a href="#" style="color: #ffffff;">Caja</a></li>
+                        <li><a href="#" style="color: #ffffff;">Atención Ciudadana</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#inicio" style="color: #ffffff;">Inicio</a></li>
+                        <li><a href="#about" style="color: #ffffff;">Nosotros</a></li>
+                        <li><a href="#features" style="color: #ffffff;">Ventajas</a></li>
+                        <li><a href="#modulos" style="color: #ffffff;">Módulos</a></li>
+                        <li><a href="#contact" style="color: #ffffff;">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Perú</p>
+                    <p><i class="fas fa-phone"></i> +51 996 909 051</p>
+                    <p><i class="fas fa-envelope"></i> informes siamperu@hotmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom" style="border-top: 1px solid #eee; color: #666;">
+                <p>&copy; 2025 SIAMsoft. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/web.js"></script>
+</body>
+</html>

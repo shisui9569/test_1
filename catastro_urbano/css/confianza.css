@@ -1,0 +1,256 @@
+        /* Estilos base consistentes */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f5f7fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        .main-header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .logo-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo img {
+            height: 50px;
+            margin-right: 15px;
+        }
+        
+        .logo-text h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        
+        .cta-button {
+            background-color: #e74c3c;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .cta-button:hover {
+            background-color: #c0392b;
+            transform: translateY(-2px);
+        }
+        
+        /* Hero Section */
+        .hero-trust {
+            background: linear-gradient(rgba(52, 152, 219, 0.9), rgba(46, 204, 113, 0.8)), 
+                        url('https://via.placeholder.com/1920x600') center/cover;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+        }
+        
+        .hero-trust h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+        
+        .hero-trust p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        /* Sección de Problema */
+        .problem-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 32px;
+            color: #2c3e50;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 3px;
+            background-color: #3498db;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .problem-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        /* Sección de Solución */
+        .solution-section {
+            background-color: #e9f5ff;
+            padding: 80px 0;
+        }
+        
+        .solution-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .solution-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+            text-align: center;
+        }
+        
+        .solution-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .solution-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+            color: #3498db;
+        }
+        
+        /* Sección de Beneficios */
+        .benefits-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .benefit-card {
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            padding: 30px;
+            border-left: 4px solid #3498db;
+        }
+        
+        /* Sección de Testimonios */
+        .testimonials-section {
+            background-color: #2c3e50;
+            color: white;
+            padding: 80px 0;
+        }
+        
+        .testimonial-slider {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .testimonial-text {
+            font-size: 20px;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        
+        .testimonial-author {
+            font-weight: bold;
+        }
+        
+        /* Sección de Transparencia */
+        .transparency-section {
+            padding: 80px 0;
+            background-color: #e9f5ff;
+        }
+        
+        .transparency-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        
+        .transparency-text {
+            flex: 1;
+        }
+        
+        .transparency-image {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .transparency-image img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        /* CTA Final */
+        .final-cta {
+            background-color: #e74c3c;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .final-cta h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .transparency-content {
+                flex-direction: column;
+            }
+            
+            .hero-trust h1 {
+                font-size: 32px;
+            }
+            
+            .hero-trust p {
+                font-size: 18px;
+            }
+            
+            .logo-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .cta-button {
+                margin-top: 20px;
+                display: inline-block;
+            }
+        }
+        
+        

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botón WhatsApp Flotante</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>SIAMsoft - Sistema de Catastro, Rentas y Caja</title>
+     <link rel="stylesheet" href="css/registro.css">
+
+<!-- Barra lateral de redes sociales -->
+    <div class="social-bar">
+        <a href="https://www.facebook.com/SIAMSoftSftwareparamunicipalidades/" class="social-icon facebook" title="Facebook"></a>
+        <a href="https://www.tiktok.com/@siamsoft_peru" class="social-icon tiktok" title="TikTok"></a>
+        <a href="https://www.youtube.com/@siamsoft" class="social-icon youtube" title="YouTube"></a>
+        <a href="https://wa.me/+51996909051" class="social-icon whatsapp" title="WhatsApp"></a>
+        <a href="sianperu@hotmail.com" class="social-icon web" title="Sitio Web"></a>
+    </div>
+
+     <div class="whatsapp-chat">
+         <div class="chat-header" id="chatToggle">
+            <h3>chatea con Siam foft</h3>
+            <button class="close-btn" id="closeChat">×</button>
+        </div>
+        <div class="chat-content" id="chatContent">
+            <div class="welcome-message">
+                Gracias por comunicarte. ¿Cómo podemos ayudarte?
+            </div>
+            <div class="schedule">  
+                Horario de Atención: Lun-Vie 08:00 a 12:00 y 01:30 a 17:30
+            </div>
+            <ul class="option-list">
+                <li class="option-item">
+                    <a href="https://wa.me/+51996909051?text=Atención%20Colegiaturas%20-%20OPCIÓN%2001" class="option-btn" target="_blank">
+                        <span class="option-number">OPCIÓN 01</span>
+                        Atención al cliente 
+                    </a>
+                </li>
+                <li class="option-item">
+                    <a href="https://wa.me/+51996909051?text=Atención%20Colegiaturas%20-%20OPCIÓN%2002" class="option-btn" target="_blank">
+                        <span class="option-number">OPCIÓN 02</span>
+                        catastroi urbano
+                    </a>
+                </li>
+                <li class="option-item">
+                    <a href="https://wa.me/+51996909051?text=Atención%20Mesa%20de%20Partes" class="option-btn" target="_blank">
+                        ajilisar tus papeleos
+                    </a>
+                </li>
+                <li class="option-item">
+                    <a href="https://wa.me/+51996909051?text=Atención%20Área%20de%20Eventos" class="option-btn" target="_blank">
+                        tramites municipales
+                    </a>
+                </li>
+                <li class="option-item">
+                    <a href="https://wa.me/+51996909051?text=Alquiler:%20Auditorio/Aulas" class="option-btn" target="_blank">
+                        etc
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // Funcionalidad para mostrar/ocultar el chat
+        const chatToggle = document.getElementById('chatToggle');
+        const closeBtn = document.getElementById('closeChat');
+        const chatContent = document.getElementById('chatContent');
+        
+        chatToggle.addEventListener('click', function() {
+            chatContent.classList.toggle('active');
+        });
+        
+        closeBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            chatContent.classList.remove('active');
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="logo_siam.png" alt="Logo de SIAMsoft">
+                <div class="logo-text">
+                    <h1></h1>
+                    <p></p>
+                    <p> Sistema Integral de Gestión Municipal</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#modulos">Módulos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>TRANSFORMA TU MUNICIPIO</h1>
+            <h2>Con el Sistema de Catastro, Rentas y Caja de SIAMsoft</h2>
+            <p>¿Transforma tu municipalidad. La gestión digital ya no es el futuro, es el presente.!</p>
+            <p>En la era digital, la eficiencia y la transparencia son clave para brindar un mejor servicio al ciudadano. Por eso, te presentamos el sistema integral de Catastro, Rentas y Caja desarrollado por SIAMsoft, una solución tecnológica diseñada especialmente para gobiernos locales del Perú.</p>
+            <a href="https://wa.me/+51996909051" class="btn" style="background-color: rgb(224, 68, 68); color: var(--government); padding: 15px 40px;">Solicitar Demostración</a>
+            <a href="#modulos" class="btn" style="background-color: #2c3e50;">Ver Módulos</a>
+        </div>
+    </section>
+
+    <section class="section" id="por-que-elegirnos">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿POR QUÉ ELEGIR SIAMSOFT?</h2>
+            </div>
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <p style="font-size: 20px; font-weight: 500;">Porque no solo vendemos software: acompañamos a tu municipio en todo el proceso de implementación, capacitación y soporte. Nuestro equipo conoce las necesidades del sector público y se enfoca en resultados tangibles.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section highlight-section" id="modulos">
+        <div class="container">
+            <div class="module-cards">
+                <div class="module-card">
+                    <h3>1. CATASTRO URBANO</h3>
+                    <ul>
+                        <li>Registro de zonas, habilitaciones urbanas, manzanas y predios</li>
+                        <li>Emisión de fichas catastrales</li>
+                        <li>Geoportal interactivo con ubicación exacta de cada inmueble</li>
+                        <li>Módulo 100% compatible con el sistema Nacional de información catastral predial (SNCP)</li>
+                         <a href="catastro urbano.html" class="btn"> Mas informacion</a>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="beneficios">
+        <div class="container">
+            <div class="section-title">
+                <h2>2. BENEFICIOS PARA LA MUNICIPALIDAD</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <h3>Mayor recaudación tributaria</h3>
+                    <a href="recaudacion.html" class="btn"> Mas informacion</a>
+                </div>
+                <div class="benefit-item">
+                    <h3>Menor tiempo de atención al ciudadano</h3>
+                    <a href="atencion al ciudadano.html" class="btn"> Mas informacion</a>
+                </div>
+                <div class="benefit-item">
+                    <h3>Reducción de errores humanos</h3>
+                    <a href="Reduccion de errores.html" class="btn"> Mas informacion</a>
+                </div>
+                <div class="benefit-item">
+                    <h3>Mejora en la toma de decisiones estratégicas</h3>
+                    <a href="toma de decicciones.html" class="btn"> Mas informacion</a>
+                </div>
+                <div class="benefit-item">
+                    <h3>Incremento en la confianza ciudadana</h3>
+                    <a href="confianza.html" class="btn"> Mas informacion</a>
+                </div>
+                <div class="benefit-item">
+                    <h3>Cumplimiento del Plan de Incentivos</h3>
+                    <a href="plan de incentivos.html" class="btn"> Mas informacion</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section highlight-section">
+        <div class="container">
+            <div class="module-cards">
+                <div class="module-card">
+                    <h3>3. ¿A QUIÉN VA DIRIGIDO ESTE SISTEMA?</h3>
+                    <ul>
+                        <li>Municipalidades provinciales y distritales</li>
+                        <li>Gerencias de rentas, catastro y fiscalización</li>
+                        <li>Áreas de tecnología</li>
+                        <a href="aquien va dirijido este sisitema.html" class="btn"> Mas informacion</a>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="module-cards">
+                <div class="module-card">
+                    <h3>4. Módulo de Catastro Urbano</h3>
+                    <ul>
+                        <li>Registro y administración de zonas, sectores y manzanas</li>
+                        <li>Fichas catastrales digitales con datos detallados por predio</li>
+                        <li>Integración cartográfica con mapas georreferenciados</li>
+                        <li>Visualización de predios en geoportales públicos y privados</li>
+                        <li>Emisión de documentos catastrales (constancias, certificados, etc.)</li>
+                         <a href="modulos de catastro.html" class="btn"> Mas informacion</a>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <h3>5. Módulo de Rentas Municipales</h3>
+                    <ul>
+                        <li>Cálculo automatizado del impuesto predial y arbitrios</li>
+                        <li>Gestión del impuesto de alcabala y vehicular</li>
+                        <li>Módulo de fiscalización tributaria con generación de resoluciones</li>
+                        <li>Emisión de cuponeras por manzana o vía</li>
+                        <li>Registro y monitoreo de fraccionamientos</li>
+                        <a href="modulo de rentas M.html" class="btn"> Mas informacion</a>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <h3>6. Módulo de Caja</h3>
+                    <ul>
+                        <li>Control de ingresos municipales por todos los conceptos</li>
+                        <li>Registro diario de pagos y conciliación bancaria simplificada</li>
+                        <li>Integración con medios digitales de pago (POS, billeteras electrónicas)</li>
+                        <li>Reportes contables y financieros en tiempo real</li>
+                        <a href="modulo de caja.html" class="btn"> Mas informacion</a>
+                    </ul>
+                </div>
+                
+                <div class="module-card">
+                    <h3>7. Módulo de Atención Ciudadana</h3>
+                    <ul>
+                        <li>Central de notificaciones para correos y WhatsApp</li>
+                        <li>Consultas ciudadanas en línea: tributos, predios, pagos, arbitrios</li>
+                        <li>Visualización del estado de cuenta del contribuyente</li>
+                        <li>Generación automática de alertas por vencimientos</li>
+                        <a href="Módulo de Atención Ciudadana.html" class="btn"> Mas informacion</a>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#modulos">Módulos</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <p>© 2025 SIAMsoft - Sistema Integral de Gestión Municipal. Todos los derechos reservados.</p>
+            <p>
+            <i class="fas fa-envelope"></i>
+            <a href="https://www.siamsoft.net/siam/" style="color: #fff"
+              >www.siamsoft.net</a
+            >
+          </p>
+        </div>
+    </footer>
+    <!-- Librerías primero, luego tu código -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="animaciones.js"></script> <!-- Tu archivo JS -->
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simulación de Chat WhatsApp</title>
+  <style>
+    /* Contenedor de botones flotantes */
+    .floating-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column; /* Alinear verticalmente */
+      gap: 10px; /* Espaciado entre botones */
+      z-index: 1000;
+    }
+
+    /* BOTÓN flotante */
+    .whatsapp-float {
+      background-color: #ffffff;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: 2px solid #000000; /* Borde negro */
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .whatsapp-float img {
+      width: 32px;
+      height: 32px;
+    }
+
+    /* VENTANA DE CHAT */
+    .chat-box {
+      position: fixed;
+      bottom: 90px;
+      right: 20px;
+      width: 300px;
+      background-color: #004B4D;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+      display: none;
+      flex-direction: column;
+      z-index: 999;
+      font-family: Arial, sans-serif;
+    }
+
+    .chat-box-header {
+      background-color: #28d6e2;
+      color: white;
+      padding: 10px;
+      border-radius: 10px 10px 0 0;
+      font-weight: bold;
+    }
+
+    .chat-box-body {
+      padding: 10px;
+      font-size: 14px;
+      max-height: 200px;
+      overflow-y: auto;
+    }
+
+    .chat-message {
+      background-color: #e1ffc7;
+      padding: 8px;
+      margin-bottom: 5px;
+      border-radius: 7px;
+      max-width: 90%;
+      word-wrap: break-word;
+    }
+
+    .chat-box textarea {
+      width: 90%;
+      height: 60px;
+      margin: 10px;
+      padding: 5px;
+      resize: none;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .chat-box button {
+      margin: 0 10px 10px 10px;
+      padding: 8px;
+      background-color: #25D366;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .chat-box button:hover {
+      background-color: #2355dd;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CONTENEDOR DE BOTONES FLOTANTES -->
+  <div class="floating-buttons">
+    <!-- BOTÓN FLOTANTE -->
+    <div class="whatsapp-float" onclick="toggleChat()">
+      <img src="logo sin fondo.png" alt="WhatsApp" />
+    </div>
+
+    <!-- BOTÓN FLOTANTE -->
+    <div class="whatsapp-float" onclick="toggleChat()">
+      <img src="whatsapp (2).png" alt="WhatsApp" />
+    </div>
+  </div>
+
+  <!-- CHAT SIMULADO -->
+  <div class="chat-box" id="chatBox">
+    <div class="chat-box-header">Chat de atención</div>
+    <div class="chat-box-body" id="chatBody">
+      <div class="chat-message">¡Hola! ¿En qué puedo ayudarte?</div>
+    </div>
+    <textarea id="userMessage" placeholder="Escribe tu mensaje..."></textarea>
+    <button onclick="simulateMessage()">Enviar</button>
+  </div>
+
+  <script>
+    function toggleChat() {
+      const chatBox = document.getElementById("chatBox");
+      chatBox.style.display = (chatBox.style.display === "flex") ? "none" : "flex";
+    }
+
+    function simulateMessage() {
+      const input = document.getElementById("userMessage");
+      const message = input.value.trim();
+      if (message !== "") {
+        const chatBody = document.getElementById("chatBody");
+        const newMessage = document.createElement("div");
+        newMessage.className = "chat-message";
+        newMessage.textContent = message;
+        chatBody.appendChild(newMessage);
+        input.value = "";
+        chatBody.scrollTop = chatBody.scrollHeight;
+
+        // Simular respuesta del bot
+        setTimeout(() => {
+          const botMessage = document.createElement("div");
+          botMessage.className = "chat-message";
+          botMessage.textContent = "Gracias por tu mensaje. Te responderemos pronto.";
+          chatBody.appendChild(botMessage);
+          chatBody.scrollTop = chatBody.scrollHeight;
+        }, 1000);
+      }
+    }
+  </script>
+
+</body>
+</html>
